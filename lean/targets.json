@@ -9,5 +9,36 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-005634-C5FA-ErdosFixedLocalSizeTransversalLinearAsymptotic",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "2ecf82da3135e9e0133b44421c1e17c73c61ee8c372fb1639997e06875a9485b",
+      "source": {
+        "revision": "47d8ea8c94e9487321cf36b94184344b8114a876",
+        "path": "README.md",
+        "sha256": "a4bb76da337dd02e04a73442559bf4fec36834770cc7d8fa782e08ade7b60d44",
+        "authors": [
+          "Paul Erdős",
+          "Dmitry G. Fon-Der-Flaass",
+          "Alexandr V. Kostochka",
+          "Zsolt Tuza"
+        ],
+        "locator": "Erdős Problems 644, second question in the main statement, about a positive linear coefficient for every fixed local size at least three.",
+        "prior_credit": "Erdős Problems attributes the question and the exact bounds for local sizes three, four, five, and six to Erdős, Fon-Der-Flaass, Kostochka, and Tuza."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every fixed integer $r\\ge 3$, does there exist a real constant $c_r>0$ such that, as $k\\to\\infty$,\n$$\nf(k,r)=(1+o(1))c_r k\\,?\n$$\nEquivalently, does $f(k,r)/k$ have a positive limit for every such $r$?",
+          "title": "Erdős Problem 644, part two — A linear transversal asymptotic for every fixed local size",
+          "value": "States a separate limit for each fixed local size and lets the coefficient depend on that size."
+        },
+        "zh": {
+          "statement": "对每个固定的整数 $r\\ge 3$，是否存在实常数 $c_r>0$，使得当 $k\\to\\infty$ 时有\n$$\nf(k,r)=(1+o(1))c_r k\\,?\n$$\n等价地，对每个这样的 $r$，$f(k,r)/k$ 是否都有正极限？",
+          "title": "Erdős 第 644 题第二问：每个固定局部规模下横截集上界的线性渐近式",
+          "value": "逐个固定局部规模来陈述极限，允许渐近系数依赖于该规模。"
+        }
+      }
+    }
+  }
 }
